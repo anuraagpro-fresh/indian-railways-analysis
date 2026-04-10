@@ -1,0 +1,52 @@
+station_id,station_code,station_name,city,state,zone
+ST001,NDLS,New Delhi,New Delhi,Delhi,Northern Railway
+ST002,DLI,Old Delhi,New Delhi,Delhi,Northern Railway
+ST003,CNB,Kanpur Central,Kanpur,Uttar Pradesh,Northern Railway
+ST004,LKO,Lucknow Charbagh,Lucknow,Uttar Pradesh,Northern Railway
+ST005,AGC,Agra Cantonment,Agra,Uttar Pradesh,Northern Railway
+ST006,ALD,Prayagraj Junction,Prayagraj,Uttar Pradesh,Northern Railway
+ST007,MB,Moradabad Junction,Moradabad,Uttar Pradesh,Northern Railway
+ST008,UMB,Ambala Cantonment,Ambala,Haryana,Northern Railway
+ST009,LDH,Ludhiana Junction,Ludhiana,Punjab,Northern Railway
+ST010,ASR,Amritsar Junction,Amritsar,Punjab,Northern Railway
+ST011,GKP,Gorakhpur Junction,Gorakhpur,Uttar Pradesh,North Eastern Railway
+ST012,BSB,Varanasi Junction,Varanasi,Uttar Pradesh,North Eastern Railway
+ST013,MFP,Muzaffarpur Junction,Muzaffarpur,Bihar,North Eastern Railway
+ST014,KOAA,Kolkata,Kolkata,West Bengal,Eastern Railway
+ST015,HWH,Howrah Junction,Howrah,West Bengal,Eastern Railway
+ST016,PNBE,Patna Junction,Patna,Bihar,Eastern Railway
+ST017,DHN,Dhanbad Junction,Dhanbad,Jharkhand,Eastern Railway
+ST018,GAY,Gaya Junction,Gaya,Bihar,Eastern Railway
+ST019,BBS,Bhubaneswar,Bhubaneswar,Odisha,South Eastern Railway
+ST020,VSKP,Visakhapatnam,Visakhapatnam,Andhra Pradesh,South Eastern Railway
+ST021,ROU,Rourkela,Rourkela,Odisha,South Eastern Railway
+ST022,SC,Secunderabad Junction,Hyderabad,Telangana,South Central Railway
+ST023,HYB,Hyderabad Deccan,Hyderabad,Telangana,South Central Railway
+ST024,GTL,Guntakal Junction,Guntakal,Andhra Pradesh,South Central Railway
+ST025,GNT,Guntur Junction,Guntur,Andhra Pradesh,South Central Railway
+ST026,MAS,Chennai Central,Chennai,Tamil Nadu,Southern Railway
+ST027,MS,Chennai Egmore,Chennai,Tamil Nadu,Southern Railway
+ST028,SBC,Bengaluru City Junction,Bengaluru,Karnataka,Southern Railway
+ST029,MYS,Mysuru Junction,Mysuru,Karnataka,Southern Railway
+ST030,TVC,Thiruvananthapuram Central,Thiruvananthapuram,Kerala,Southern Railway
+ST031,ERS,Ernakulam Junction,Kochi,Kerala,Southern Railway
+ST032,MDU,Madurai Junction,Madurai,Tamil Nadu,Southern Railway
+ST033,CBE,Coimbatore Junction,Coimbatore,Tamil Nadu,Southern Railway
+ST034,CSMT,Chhatrapati Shivaji Maharaj Terminus,Mumbai,Maharashtra,Western Railway
+ST035,BCT,Mumbai Central,Mumbai,Maharashtra,Western Railway
+ST036,ADI,Ahmedabad Junction,Ahmedabad,Gujarat,Western Railway
+ST037,ST,Surat,Surat,Gujarat,Western Railway
+ST038,BRC,Vadodara Junction,Vadodara,Gujarat,Western Railway
+ST039,RTM,Ratlam Junction,Ratlam,Madhya Pradesh,Western Railway
+ST040,JP,Jaipur Junction,Jaipur,Rajasthan,Western Railway
+ST041,JU,Jodhpur Junction,Jodhpur,Rajasthan,Western Railway
+ST042,PUNE,Pune Junction,Pune,Maharashtra,Central Railway
+ST043,NGP,Nagpur Junction,Nagpur,Maharashtra,Central Railway
+ST044,BSL,Bhusaval Junction,Bhusaval,Maharashtra,Central Railway
+ST045,DBRG,Dibrugarh,Dibrugarh,Assam,Northeast Frontier Railway
+ST046,GHY,Guwahati,Guwahati,Assam,Northeast Frontier Railway
+ST047,UBL,Hubballi Junction,Hubballi,Karnataka,South Western Railway
+ST048,BGM,Belagavi,Belagavi,Karnataka,South Western Railway
+ST049,JHS,Jhansi Junction,Jhansi,Uttar Pradesh,North Central Railway
+ST050,GWL,Gwalior Junction,Gwalior,Madhya Pradesh,North Central Railway
+ST051,BPL,Bhopal Junction,Bhopal,Madhya Pradesh,North Central Railway

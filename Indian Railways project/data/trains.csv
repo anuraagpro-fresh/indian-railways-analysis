@@ -1,0 +1,101 @@
+train_id,train_number,train_name,train_type,origin_code,destination_code,total_seats,departure_time
+TR001,12301,Howrah Rajdhani Express,Rajdhani,NDLS,HWH,650,16:55
+TR002,12951,Mumbai Central Rajdhani Express,Rajdhani,NDLS,BCT,700,16:00
+TR003,12431,Thiruvananthapuram Rajdhani,Rajdhani,NDLS,TVC,600,11:00
+TR004,12423,Dibrugarh Rajdhani Express,Rajdhani,NDLS,DBRG,580,21:00
+TR005,22691,Bangalore Rajdhani Express,Rajdhani,NDLS,SBC,620,20:30
+TR006,12309,Patna Rajdhani Express,Rajdhani,NDLS,PNBE,600,18:15
+TR007,12001,Bhopal Shatabdi Express,Shatabdi,NDLS,BPL,1100,06:00
+TR008,12009,Mumbai Shatabdi Express,Shatabdi,NDLS,BCT,1100,06:00
+TR009,12027,Chennai Shatabdi Express,Shatabdi,MAS,SBC,1050,06:00
+TR010,12007,Mysuru Shatabdi Express,Shatabdi,MAS,MYS,1000,06:00
+TR011,12031,Amritsar Shatabdi Express,Shatabdi,NDLS,ASR,1100,07:20
+TR012,12213,Mumbai Duronto Express,Duronto,NDLS,CSMT,750,23:00
+TR013,12259,Sealdah Duronto Express,Duronto,NDLS,KOAA,720,12:40
+TR014,22209,Mumbai Central Duronto,Duronto,NDLS,BCT,730,22:00
+TR015,12621,Tamil Nadu SF Express,Superfast,NDLS,MAS,1800,22:30
+TR016,12627,Karnataka Express,Superfast,NDLS,SBC,1850,20:00
+TR017,12721,Dakshin Express,Superfast,NDLS,HYB,1750,23:00
+TR018,11301,Udyan Express,Superfast,CSMT,SBC,1800,08:05
+TR019,12859,Gitanjali Express,Superfast,CSMT,HWH,1900,06:05
+TR020,12393,Sampoorna Kranti Express,Superfast,NDLS,PNBE,1700,19:30
+TR021,12903,Golden Temple Mail,Superfast,CSMT,ASR,1800,21:30
+TR022,12615,Grand Trunk Express,Superfast,NDLS,MAS,1850,18:40
+TR023,12203,Garib Rath Express,Garib Rath,NDLS,CSMT,1400,22:45
+TR024,12216,Garib Rath AC Express,Garib Rath,NDLS,KOAA,1350,14:30
+TR025,12067,Jan Shatabdi Express,Jan Shatabdi,CSMT,PUNE,1300,06:10
+TR026,12079,Jan Shatabdi Express,Jan Shatabdi,MAS,CBE,1250,06:15
+TR027,15506,Ambala Mail Express,Express,JU,UMB,1959,07:15
+TR028,17912,Belagavi Moradabad Express,Passenger,BGM,MB,889,00:00
+TR029,14257,Kolkata Howrah Fast Passenger,Passenger,KOAA,HWH,827,13:15
+TR030,11106,Vadodara Mail Express,Express,MYS,BRC,2028,22:45
+TR031,16514,Hyderabad Gaya Express,Express,SC,GAY,1420,02:45
+TR032,15333,Moradabad Hyderabad Express,Express,MB,HYB,1818,23:45
+TR033,15803,Mumbai Ambala Fast Passenger,Passenger,BCT,UMB,880,11:15
+TR034,14733,Guwahati Express,Express,GHY,AGC,1877,02:15
+TR035,16977,Guntur Mail Express,Express,MB,GNT,1664,11:30
+TR036,12169,Kolkata Nagpur Fast Passenger,Express,KOAA,NGP,1918,20:15
+TR037,18573,Hubballi Link Express,Express,BCT,UBL,1367,08:15
+TR038,11525,Bhusaval Express,Express,BSL,ROU,1434,12:30
+TR039,14483,Kolkata Link Express,Passenger,AGC,KOAA,1122,12:45
+TR040,19830,Amritsar Express,Express,ASR,DHN,1452,23:45
+TR041,13266,Vadodara Chennai Fast Passenger,Express,BRC,MAS,1424,15:00
+TR042,13621,Lucknow Link Express,Express,JHS,LKO,1356,19:00
+TR043,11188,Ratlam Thiruvananthapuram Express,Passenger,RTM,TVC,1057,21:30
+TR044,15808,Pune Link Express,Express,GWL,PUNE,1314,05:45
+TR045,19201,Hubballi Mail Express,Express,NDLS,UBL,2195,16:00
+TR046,13504,Jodhpur Express,Passenger,JU,VSKP,1003,05:00
+TR047,12832,Ratlam Express,Passenger,RTM,ROU,819,09:15
+TR048,12403,Patna Link Express,Passenger,LKO,PNBE,880,02:15
+TR049,13705,Ludhiana Express,Passenger,LDH,NGP,1362,16:45
+TR050,16107,Mumbai Link Express,Express,KOAA,BCT,1930,21:30
+TR051,15061,Mumbai Mail Express,Passenger,MYS,CSMT,923,02:30
+TR052,14608,New Delhi Vadodara Express,Passenger,DLI,BRC,1035,02:00
+TR053,16413,Howrah Agra Express,Express,HWH,AGC,2080,16:15
+TR054,19834,Nagpur Mail Express,Passenger,GAY,NGP,1019,23:45
+TR055,14119,Patna Bhopal Express,Passenger,PNBE,BPL,1216,03:45
+TR056,11887,Hyderabad Bengaluru Express,Passenger,HYB,SBC,1278,01:45
+TR057,14139,Hyderabad Mail Express,Express,UBL,SC,1454,17:45
+TR058,18579,Bengaluru Mail Express,Express,LDH,SBC,1485,02:45
+TR059,19856,Ahmedabad Moradabad Express,Express,ADI,MB,1867,02:15
+TR060,14502,Chennai Link Express,Passenger,GKP,MS,1292,01:15
+TR061,18454,Guntur Express,Passenger,GNT,NDLS,1071,13:45
+TR062,11958,Amritsar Muzaffarpur Fast Passenger,Express,ASR,MFP,1422,23:00
+TR063,18811,Belagavi Rourkela Fast Passenger,Express,BGM,ROU,1251,16:15
+TR064,14044,Lucknow Coimbatore Express,Express,LKO,CBE,2071,19:00
+TR065,15033,Bhusaval Patna Fast Passenger,Passenger,BSL,PNBE,922,19:00
+TR066,19565,Jaipur Express,Passenger,JP,ALD,1397,08:15
+TR067,15351,Guwahati Link Express,Express,NGP,GHY,1444,04:30
+TR068,18508,Thiruvananthapuram Rourkela Fast Passenger,Express,TVC,ROU,1209,18:00
+TR069,15345,Mumbai Mail Express,Express,AGC,BCT,1718,11:00
+TR070,18179,Patna Guntakal Fast Passenger,Express,PNBE,GTL,1361,22:30
+TR071,15905,Jaipur Pune Express,Passenger,JP,PUNE,808,04:30
+TR072,15462,Ambala Express,Passenger,UMB,MB,959,19:15
+TR073,15325,Guwahati Hyderabad Fast Passenger,Express,GHY,SC,1903,15:30
+TR074,11722,Lucknow Prayagraj Express,Passenger,LKO,ALD,1083,10:15
+TR075,18239,Jodhpur Dhanbad Fast Passenger,Express,JU,DHN,1959,22:45
+TR076,13442,Ahmedabad New Delhi Fast Passenger,Express,ADI,NDLS,1277,01:30
+TR077,13088,Vadodara Ahmedabad Express,Express,BRC,ADI,1640,09:30
+TR078,15088,Bhopal Kanpur Express,Express,BPL,CNB,1415,11:45
+TR079,14878,Belagavi Mail Express,Express,JP,BGM,2147,05:45
+TR080,17745,Varanasi Mail Express,Express,DLI,BSB,2001,08:15
+TR081,11634,Dibrugarh Link Express,Express,BPL,DBRG,1591,07:15
+TR082,14728,Hyderabad Mail Express,Express,TVC,HYB,2040,00:15
+TR083,12137,Chennai Express,Express,MAS,SC,2085,11:45
+TR084,11452,Bhusaval Mumbai Express,Express,BSL,BCT,2161,08:15
+TR085,18119,Vadodara Express,Express,BRC,DHN,1311,23:30
+TR086,17311,Bengaluru Ratlam Fast Passenger,Passenger,SBC,RTM,918,06:30
+TR087,19518,Kanpur Guwahati Fast Passenger,Passenger,CNB,GHY,801,21:15
+TR088,16409,Guntakal Bengaluru Fast Passenger,Express,GTL,SBC,2171,10:00
+TR089,17691,Hubballi Express,Passenger,UBL,VSKP,1116,12:30
+TR090,17211,Ludhiana Mail Express,Express,ADI,LDH,1630,19:30
+TR091,15700,Ahmedabad Mail Express,Express,MAS,ADI,1511,13:30
+TR092,19375,Mysuru Link Express,Passenger,TVC,MYS,1018,23:15
+TR093,16491,Nagpur Prayagraj Express,Express,NGP,ALD,1727,07:30
+TR094,11757,Muzaffarpur Mail Express,Express,HWH,MFP,1225,15:00
+TR095,17291,Chennai Link Express,Passenger,TVC,MS,999,12:15
+TR096,12746,Pune Link Express,Express,ASR,PUNE,2114,07:15
+TR097,15082,Dibrugarh Mumbai Express,Passenger,DBRG,CSMT,851,14:15
+TR098,16198,Nagpur Link Express,Passenger,TVC,NGP,1372,19:45
+TR099,18777,Mysuru Link Express,Express,ADI,MYS,1961,08:15
+TR100,14919,Jodhpur Express,Passenger,JU,GAY,1296,14:00
